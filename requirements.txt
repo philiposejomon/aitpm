@@ -1,0 +1,5 @@
+# Virtual TPM demo — Python dependencies
+# Everything is mocked; no external API calls are made at runtime.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pytest>=8.0

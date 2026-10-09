@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual TPM — Slack demo</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="ws-name">Acme Corp <span class="ws-sub">demo workspace</span></div>
+    <div class="side-label">Channels</div>
+    <div class="chan"># general</div>
+    <div class="chan"># releases</div>
+    <div class="chan active"># tpm-helpers</div>
+    <div class="side-label">Direct messages</div>
+    <div class="chan">🤖 Virtual TPM <span class="app-tag">APP</span></div>
+    <div class="chan"> Priya Sharma</div>
+    <div class="side-spacer"></div>
+    <button id="reset-btn" title="Reset the demo user (replays the first-run consent flow)">↺ reset demo</button>
+    <div class="side-note">Simulated Slack UI.<br>All connectors mocked.<br>Real GitHub is opt-in via <code>--real</code>.</div>
+  </aside>
+  <main id="main">
+    <header id="chan-header">
+      <span class="chan-title"># tpm-helpers</span>
+      <span class="chan-desc">Ask Virtual TPM anything — type <code>/asktpm …</code></span>
+    </header>
+    <div id="messages"></div>
+    <div id="composer">
+      <input id="input" type="text" autocomplete="off"
+             placeholder="Message #tpm-helpers — try /asktpm check PR #4821 for merge rules">
+      <button id="send">Send</button>
+    </div>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
