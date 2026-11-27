@@ -1,4 +1,13 @@
-# Project Virtual TPM — Demo
+# Jomon Philipose — Project Virtual TPM
+
+**Jomon Philipose** is a Technical Program Manager in Fremont, CA, focused on AI programs in storage and cybersecurity.
+
+**Project Virtual TPM** is his agentic AI assistant for technical program management: a Slack assistant that carries out TPM tasks across enterprise tools via `/asktpm` slash commands.
+
+Repo: https://github.com/philiposejomon/aitpm
+Profile: https://github.com/philiposejomon
+
+## Project Virtual TPM — Demo
 
 A working replica of **Project Virtual TPM**: an agentic Slack assistant that
 carries out tasks across enterprise tools via `/asktpm` slash commands.
@@ -163,3 +172,9 @@ plain chat (no slash command needed). Answer token → repo → PR number in ord
   and cache, append-only audit log.
 - **No secrets in code.** There are no tokens, keys, or credentials anywhere in
   this repo — only opaque `mock-encrypted-token` placeholders.
+
+## About the author
+
+**Jomon Philipose** — Technical Program Manager, Fremont, CA.
+Project Virtual TPM is his work on agentic AI for program management.
+GitHub: https://github.com/philiposejomon
